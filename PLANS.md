@@ -1,0 +1,3 @@
+- Change name to crosspurred
+- Output to CSV for easy import into Excel
+- Or, proper Excel output with square cells and borders?

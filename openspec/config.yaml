@@ -1,0 +1,23 @@
+schema: spec-driven
+
+# Project context (optional)
+# This is shown to AI when creating artifacts.
+# Add your tech stack, conventions, style guides, domain knowledge, etc.
+# Example:
+#   context: |
+#     Tech stack: TypeScript, React, Node.js
+#     We use conventional commits
+#     Domain: e-commerce platform
+
+rules:
+  proposal:
+    - "Keep proposals under 800 words"
+    - "Always include a 'Non-goals' section"
+  design:
+    - "Always include an 'open questions' section. Say 'no open questions' if everything is resolved."
+  tasks:
+    - "Break tasks into small, actionable chunks"
+    - "Always include verification tasks: ruff format, ruff check, ty check, and
+      pytest. Run ruff and ty on both src/ and tests/"
+    - "Always review documentation and update if necessary: Read README.md,
+      PLANS.md, and AGENTS.md and update whatever is necessary."
